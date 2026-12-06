@@ -1,0 +1,12 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+1001,A1,"First product, blue",3,12/1/2010 8:26,0.1234,101,United Kingdom
+1001,A1,"First product, blue",3,12/1/2010 8:26,0.1234,101,United Kingdom
+C1001,A1,Refund,-2,12/1/2010 8:29,0.1234,101,United Kingdom
+1002,A2,"Multiline
+description",2,12/2/2010 9:15,1.235,102,France
+1003,A3,No customer,1,12/2/2010 9:16,5,,France
+1004,A4,Unexpected negative, -1,12/2/2010 9:17,1.00,102,France
+1005,A5,Too precise,1,12/2/2010 9:18,0.00001,102,France
+1006,A6,Wrong width,1,12/2/2010 9:19,1.00,102
+1007,A7,Wrong date,1,2/30/2010 9:19,1.00,102,France
+1008,A8,Free sample,1,12/2/2010 9:20,0,102,France

@@ -1,0 +1,6 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+1,A,Tea,2,12/1/2010 8:26,2.1250,11,UK
+1,A,Tea,2,12/1/2010 8:26,2.1250,11,UK
+2,B,Coffee,3,1/1/2011 8:26,4.00,12,France
+C1,A,Tea,-1,1/3/2011 8:26,2.1250,11,UK
+4,X,Unassigned,1,1/4/2011 8:30,1.00,,France

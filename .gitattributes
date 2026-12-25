@@ -1,0 +1,2 @@
+tests/fixtures/*.csv text eol=lf
+warehouse/examples/*.csv text eol=lf
